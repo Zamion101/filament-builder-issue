@@ -5,6 +5,12 @@
     "description": "The skeleton application for the Laravel framework.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "/full/or/relative/path/to/development/package"
+        }
+    ],
     "require": {
         "php": "^8.2",
         "filament/filament": "^4.1",

@@ -32,6 +32,7 @@ class FormResource extends Resource
         return FormsTable::configure($table);
     }
 
+
     public static function getRelations(): array
     {
         return [

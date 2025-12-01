@@ -10,6 +10,7 @@ use Filament\Tables\Table;
 
 class FormsTable
 {
+
     public static function configure(Table $table): Table
     {
         return $table
@@ -23,6 +24,8 @@ class FormsTable
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
+            ->persistColumnSearchesInSession()
+            ->persistFiltersInSession()
             ->filters([
                 //
             ])

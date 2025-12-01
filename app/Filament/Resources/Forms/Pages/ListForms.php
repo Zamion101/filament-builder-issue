@@ -16,4 +16,8 @@ class ListForms extends ListRecords
             CreateAction::make(),
         ];
     }
+
+    protected function persistTableColumns(): void
+    {
+    }
 }
